@@ -16,11 +16,13 @@ Batch-processing version for analyzing multiple image pairs in a given folder.
 
 ## How to Use (Contact5All_v5_All)
 1. Load a two z-stack images
-2. Run Contact5All_v5_All.ijm
-3. Set preprocessing parameters in the GUI:
+2. Run Contact5All_v5_All.ijm. A GUI will show up:
+<img width="405" height="440" alt="image" src="https://github.com/user-attachments/assets/4c54c843-fe7f-4cc7-b6f0-102c22c09a2f" />
+
+3. Set preprocessing parameters:
     - Gaussian blur radius
     - Background subtraction radius
-    - Thresholding method
+    - Thresholding method (Options: Otsu, Default, Huang, Intermodes, IsoData, Li, MaxEntropy, Mean, MinError, Minimum, Moments, Percentile, RenyiEntropy, Shanbhag, Triangle, Yen)
     - Lower intensity cutoff
 4. Run the analysis
 5. Export results from the results table, save contact images if needed. 
